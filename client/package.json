@@ -85,7 +85,9 @@
     },
     "linkify-it": "^5.0.2",
     "svgo": "^3.3.5",
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "decode-uri-component": "^0.5.1",
+    "markdown-it": "^14.3.3"
   },
   "dependencies": {
     "@ballerina/highlightjs-ballerina": "^1.0.1",
@@ -133,7 +135,7 @@
     "linkifyjs": "^4.3.2",
     "lodash": "^4.18.1",
     "lowlight": "^3.3.0",
-    "markdown-it": "^13.0.2",
+    "markdown-it": "^14.3.3",
     "nanoid": "^5.1.7",
     "papaparse": "^5.5.3",
     "patch-package": "^8.0.1",
