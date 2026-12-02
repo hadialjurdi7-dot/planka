@@ -46,11 +46,14 @@
   },
   "overrides": {
     "body-parser": "^1.20.6",
+    "cross-spawn": "^7.1.0",
     "diff": "^8.0.4",
+    "engine.io": "^6.6.12",
     "multiparty": "^4.3.0",
     "qs": "^6.15.2",
     "serialize-javascript": "^7.0.7",
-    "uuid": "$uuid"
+    "uuid": "$uuid",
+    "ws": "^8.23.0"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1009.0",
